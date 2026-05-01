@@ -1,0 +1,8 @@
+node_modules
+package-lock.json
+
+functional_react/node_modules
+functional_react/package-lock.json
+
+react/node_modules
+react/package-lock.json
